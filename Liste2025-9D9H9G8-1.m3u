@@ -328,8 +328,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:0 ,VEVO POP
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="",XITE Nuevo Latino
-https://d3bsgqzbpkrvbb.cloudfront.net/XITE_Nuevo_Latino.m3u8
 #EXTINF:0 ,TRACE URBAN
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:0 ,TRACE BRAZUCA
@@ -342,7 +340,7 @@ https://live-3.otcnet.ru/Mezzo/index.m3u8
 https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
 #EXTINF:0 ,QwestTV
 https://qwest-jazz-plex.amagi.tv/playlist.m3u8
-#EXTINF:0 ,STINGRAY CLASSICA
+#EXTINF:0 ,Stingray Classica
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3038
 
 #EXTINF:0 ,FashionTV
