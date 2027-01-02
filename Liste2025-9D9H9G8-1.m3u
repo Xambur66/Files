@@ -219,10 +219,9 @@ https://jmp2.uk/stvp-FR1800005X0
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=11074
 #EXTINF:0 ,TV5 MONDE+ Chefs
 https://jmp2.uk/stvp-FR1300003HM
-#EXTINF:0 ,M6 international
-https://gitlab.com/-/snippets/6007730/raw/main/6m2.m3u8
 #EXTINF:0 ,M6
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+https://gitlab.com/-/snippets/6007730/raw/main/6m2.m3u8
+
 #EXTINF:0 ,TFX
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:0 ,6TER
