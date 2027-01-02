@@ -239,12 +239,13 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://webtv.monacoinfo.com/live/prod/index.m3u8
 #EXTINF:0 ,Monte Carlo Digital Television
 https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
-
+#EXTINF:0 ,Rai News 24 HD
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:0 ,TVE Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_720.m3u8
-#EXTINF:0 ,TVE 24H
+#EXTINF:0 ,24H
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15621
-#EXTINF:0 ,TVE LA1
+#EXTINF:0 ,LA1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
 #EXTINF:0 ,TVE LA2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
